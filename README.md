@@ -21,6 +21,4 @@ python3 calculadora.py
 - Python 3.x
 - Tkinter (incluído na maioria das instalações do Python)
 
-## Licença
 
-MIT
